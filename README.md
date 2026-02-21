@@ -1,6 +1,24 @@
 # List of startups and companies in Chad
-We recense the chadian entreprise and startup by sector. 
+This repository compiles as comprehensive a list as possible of **startups**, **tech/other companies**, and **incubated projects** in Chad, broken down by sector as follows:
+- Digital technology and tech training
+- Incubation/acceleration
+- E-commerce and classified ads
+- Agri-tech and agricultural solutions
+- Connected health (e-health)
+- Business services, cybersecurity, online employment, renewable energy, etc.
 
+## Objectives of the repository
+> Make the Chadian startup ecosystem visible; 
+> Serve as an open-source database for researchers, investors, journalists, and entrepreneurs;
+> Enable community contributions (Pull Requests welcome!)
+
+## How to contribute?
+1. Fork the repo
+2. Add/modify an entry in the CSV/Markdown/JSON file (depending on the format chosen)
+3. Verify sources (website, LinkedIn, Tracxn, F6S, official announcements)
+4. Submit a Pull Request with a short description
+
+## LIST
 | Name | Sector | Year of establishment | Web site / Social media |
 |------|--------|----------------------|------------------------|
 | Job Booster Chad Entreprise | Emploi / RH | 2020 | https://jobboosterchad-entreprise.com/ |
@@ -25,3 +43,7 @@ We recense the chadian entreprise and startup by sector.
 | Ets BAKARA NADIF | Agropastorale, alimentaire | 2020 | https://www.facebook.com/p/ETs-Bakara-Nadif-100069912039472/ |
 | Natural Halla | Agribusiness, Food production | ~2020s | https://vc4a.com/ventures/natural-halla/ |
 | Grainothèque Tchad | Agriculture / conservation semences | ~2020s | http://www.grainotheque-tchad.com / https://www.facebook.com/grainotheque |
+
+
+
+**Disclaimer**: Information is collected from open sources and may change rapidly. No guarantee of 100% completeness or timeliness. Always check directly with the companies.
